@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Accent Colors */
+  --color-accent-gold: #e2b963;
+  --color-accent-gold-dark: #b89345;
+}
+
+/* 1. Default Light Mode Styles */
+:root {
+  --theme-transition-duration: 0.25s;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color var(--theme-transition-duration) ease, color var(--theme-transition-duration) ease;
+}
+
+/* Modern inputs custom borders */
+input, select, textarea {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+  transition: background-color var(--theme-transition-duration) ease, border-color var(--theme-transition-duration) ease, color var(--theme-transition-duration) ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #e11d48;
+  box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+}
+
+/* Form container label colors */
+label {
+  color: #334155;
+  transition: color var(--theme-transition-duration) ease;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Premium shadows & accents */
+.elegant-glow {
+  box-shadow: 0 0 20px rgba(225, 29, 72, 0.05);
+}
+
+.elegant-border {
+  border-color: #e2e8f0;
+  transition: border-color var(--theme-transition-duration) ease;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: background var(--theme-transition-duration) ease, border-color var(--theme-transition-duration) ease;
+}
+
+/* 2. Elegant Dark Mode Variables Override */
+.dark {
+  /* Elegant Dark Base Mapping */
+  --color-white: #121216;
+  
+  --color-slate-50: #0a0a0c;
+  --color-slate-100: #1e1e24;
+  --color-slate-200: #2a2a32;
+  --color-slate-300: #3f3f46;
+  --color-slate-400: #7a7a85;
+  --color-slate-500: #a1a1aa;
+  --color-slate-600: #cccccc;
+  --color-slate-700: #e4e4e7;
+  --color-slate-800: #f4f4f5;
+  --color-slate-900: #ffffff;
+  --color-slate-950: #ffffff;
+
+  --color-gray-50: #0a0a0c;
+  --color-gray-100: #1e1e24;
+  --color-gray-200: #2a2a32;
+  --color-gray-300: #3f3f46;
+  --color-gray-400: #7a7a85;
+  --color-gray-500: #a1a1aa;
+  --color-gray-600: #cccccc;
+  --color-gray-700: #e4e4e7;
+  --color-gray-800: #f4f4f5;
+  --color-gray-900: #ffffff;
+  --color-gray-950: #ffffff;
+
+  --color-zinc-50: #0a0a0c;
+  --color-zinc-100: #1e1e24;
+  --color-zinc-200: #2a2a32;
+  --color-zinc-300: #3f3f46;
+  --color-zinc-400: #7a7a85;
+  --color-zinc-500: #a1a1aa;
+  --color-zinc-600: #cccccc;
+  --color-zinc-700: #e4e4e7;
+  --color-zinc-800: #f4f4f5;
+  --color-zinc-900: #121216;
+  --color-zinc-950: #0a0a0c;
+
+  /* Premium Elegant Blood-Red Palette */
+  --color-red-50: rgba(225, 29, 72, 0.08);
+  --color-red-100: rgba(225, 29, 72, 0.16);
+  --color-red-200: rgba(225, 29, 72, 0.3);
+  --color-red-300: rgba(225, 29, 72, 0.5);
+  --color-red-400: #fb7185;
+  --color-red-500: #f43f5e;
+  --color-red-600: #e11d48;
+  --color-red-700: #fb7185;
+  --color-red-800: #9f1239;
+  --color-red-900: #881337;
+
+  /* Custom Badge Neon Overlays (Elegant Dark Mode mapped) */
+  --color-rose-50: rgba(244, 63, 94, 0.08);
+  --color-rose-100: rgba(244, 63, 94, 0.15);
+  --color-rose-200: rgba(244, 63, 94, 0.3);
+  --color-rose-700: #fda4af;
+
+  --color-blue-50: rgba(59, 130, 246, 0.08);
+  --color-blue-100: rgba(59, 130, 246, 0.15);
+  --color-blue-200: rgba(59, 130, 246, 0.3);
+  --color-blue-700: #93c5fd;
+
+  --color-sky-50: rgba(14, 165, 233, 0.08);
+  --color-sky-100: rgba(14, 165, 233, 0.15);
+  --color-sky-200: rgba(14, 165, 233, 0.3);
+  --color-sky-700: #7dd3fc;
+
+  --color-emerald-50: rgba(16, 185, 129, 0.08);
+  --color-emerald-100: rgba(16, 185, 129, 0.15);
+  --color-emerald-200: rgba(16, 185, 129, 0.3);
+  --color-emerald-700: #6ee7b7;
+
+  --color-teal-50: rgba(20, 184, 166, 0.08);
+  --color-teal-100: rgba(20, 184, 166, 0.15);
+  --color-teal-200: rgba(20, 184, 166, 0.3);
+  --color-teal-700: #5eead4;
+
+  --color-purple-50: rgba(168, 85, 247, 0.08);
+  --color-purple-100: rgba(168, 85, 247, 0.15);
+  --color-purple-200: rgba(168, 85, 247, 0.3);
+  --color-purple-700: #d8b4fe;
+
+  --color-violet-50: rgba(139, 92, 246, 0.08);
+  --color-violet-100: rgba(139, 92, 246, 0.15);
+  --color-violet-200: rgba(139, 92, 246, 0.3);
+  --color-violet-700: #c4b5fd;
+}
+
+/* Global native overrides for dark mode */
+.dark body {
+  background-color: #0a0a0c;
+  color: #f4f4f5;
+}
+
+/* Modern inputs custom borders for dark mode */
+.dark input, .dark select, .dark textarea {
+  background-color: #1a1a20;
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+/* Form container label colors for dark mode */
+.dark label {
+  color: #e4e4e7;
+}
+
+/* Scrollbar customizations for dark mode */
+.dark::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+.dark::-webkit-scrollbar-thumb {
+  background: #2a2a32;
+}
+.dark::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Premium shadows & accents for dark mode */
+.dark .elegant-glow {
+  box-shadow: 0 0 20px rgba(225, 29, 72, 0.15);
+}
+
+.dark .elegant-border {
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.dark .glass-panel {
+  background: rgba(18, 18, 22, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}

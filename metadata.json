@@ -1,0 +1,6 @@
+{
+  "name": "LifeSave Blood Bank",
+  "description": "A secure, modern Blood Donor Management System with role-based administration, live tracking, requests dispatch, and donor directories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

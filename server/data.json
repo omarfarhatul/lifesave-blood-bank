@@ -1,0 +1,149 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "System Administrator",
+      "email": "admin@bloodbank.com",
+      "password": "$2a$10$UoWbX.NfS5D7ZJ1HshZzFOKS4kEqSIn.jK5pX2zK96gD1z6/m9zIe",
+      "role": "admin",
+      "created_at": "2026-06-24T06:19:51.726Z",
+      "phone": "01756855578",
+      "address": "Feni",
+      "profile_image": "data:image/jpeg;base64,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",
+      "blood_group": "A+"
+    },
+    {
+      "id": 2,
+      "name": "Omar Farhatul",
+      "email": "omarfarhatul420@gmail.com",
+      "password": "$2b$10$I/P4osHBcceEmO50q36mWefjCDnXxX7i/K7LkUnoaGOAu3W2YdtWS",
+      "role": "user",
+      "phone": null,
+      "address": null,
+      "profile_image": null,
+      "blood_group": null,
+      "created_at": "2026-06-24T07:51:50.953Z"
+    },
+    {
+      "id": 3,
+      "name": "Rakib",
+      "email": "rakib1@gmail.com",
+      "password": "$2b$10$FOwe5294ZmYmqYch4n0GheG3z62JsWDfflBOAQen3fD1EDkouZuIm",
+      "role": "user",
+      "phone": "01456854456",
+      "address": "Dhaka",
+      "profile_image": null,
+      "blood_group": "A+",
+      "created_at": "2026-06-24T08:01:41.973Z"
+    },
+    {
+      "id": 4,
+      "name": "Hossain",
+      "email": "omarfarhatulhossain@gmail.com",
+      "password": "$2b$10$jvI6xdZk9tVo7SyUT0ow8OI8vaIjbfhhTClWMRYmB7Kwp2tRG.hGm",
+      "role": "user",
+      "phone": "0145685577",
+      "address": "Savar, Dhaka",
+      "profile_image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCACFAMgDASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAAAwACBAUGAQf/xAA8EAACAQMDAQQIAwYFBQAAAAABAgMABBEFEiExBhMiQRQjMlFhcYGRQqHBBxUkUrHRFiUzQ/AmcpKi8f/EABgBAAMBAQAAAAAAAAAAAAAAAAABAgME/8QAIBEBAAMAAgIDAQEAAAAAAAAAAAECEQMxITISQVETIv/aAAwDAQACEQMRAD8A1FyjshUJnNLAVVHd+XPFHXvWdwCPDXGE2MHFZLAMkTEgKeOKYzpvIwcYoq+pQ7gMk11+BnZ1oCGe4DEknJoUxUKNrEEmpOzMoJTgUJijMR3fIoIySNCB6yhMWAPjFPlC7D4TmuFYsKCDkigGbWK43DJrm1448cHFOKxBuCRTdqFWy5FANUyOudoofjXcSgNE2qFwJMCqy/1az004uLpVJ6IDlj8hQaaH7xTiPpQ1jXeSycVUf4hRU9XBJg85dgM/1o9t2gtLhgrSrE/8rkf1oPFie7XjaRQmRTIM5AoikyEOrKy+8c0mZtwGBzQQQWNfCCaY+O8ADGisjCQHaMUNn8eO75oNwjGcPQ3LDAEnWusSSMx4AprFGPKGgnQGQEBwSaR3AgAg0xmTIwpogMefOgwjvCsOMmhYfawKg0Vyu4AZ5NIqvOGOaAihWUHKA0qeVPeAbqVAegqkYZiJMA8/OgsMzbRJxjNETY0kh2kL5UxjCuc9aCDeINxvpsm9Rnf0oTyRkHZnNdYRsoy1APy+3ORzQQsyknjxGngRge3Q1fc5AbgUE4XkMhXaDihuHLA7BiiKoV2bvMsfjVVe6vHbTtGzjwijQms/jA2DmmyMvKhOaootcgluMGXac8Zqzjl3kuj5z1paO1P2l7SQaJbrGqhrqQeBSenxNYdrhQpu55WkupPES/P5Vb9pdI/fXbCG37zazqikjy5/tXptj+zPQhbrE6s2BjJPWla2NaU2NeBXup3MzjxHA6beMVHWa9LAgSBs9cede+ap2A0C2YGGIbl99UN9pmnwwsBGnHA4qZ5YjxjSOCZ86wOidp7nS7gR3cbMje15HFei6fe22o2iXcEhKN0+Fec6/FGULKoyhyDVt+zi6Zo7+2JBQFZAuPfwcfYVcTsaxtGTjcjxZ8dDxht28Gnd4mSNhoK7SzEqceVNLu5nyNwpux+TkUiyDgKaECoY53UGcu9mI44pYdWJwDTcxq3GabuUufEcUAVNzH2RxXDu3k7OKau0DhjzTlIJI3UAJsnkJSp5XCnElKgNwZ3jU5jGKrm1COSbgL7sU69Sb0ZyZuceVYK/t5rGQ3Ed25OckZqbXw4rM9N53pJ/0+KFLOoG0ocnpVXo9/Pd6dHK2Mmp4715VckYFUnBkZFiXMZzS71B/tmuLJKZSuBjFItJyMCgOMoAEpU7T0rC9p4USU3ETMWPtfCts8kqxKjLkVHbSYdRlVJYxjOSKUxqZjXmlpeQzCKIoe93e0a2+kNutykylSp4+ND1vs3a2t1E0MQQg54qWjEBfBwBREYKwzGp3Ig7e2fd5ZgEGB1znp/SvbIcBMyOFXHmcV5UugOO1mna0kbOkkxVgT0dUJX6HFWPaqxuGjkumaSRHXdG7TbF+GP/AJWV8mXZxbFWo1O4t2kIWbI+dZXX2soIjGZQr+9mAqq7JaZqNw9082UiEDkF9xBwB0z8x96zV0l5fLLcFQ7biNzKSM56VEU2WtrzFekHX4ybZmjYOCM5U5yKl/s1Gbu/IfawjXw+8ZP/AD61H9FkRN01uq54wMgEflV/2EtbeDT7mQR4naTaxB/COlb1nIxyckTutUiOpY7gc0095kjiusVC8ZrvqwvBOapAOH3bsA0zc2TlRXXYKRtJrjBRnxc0A3LFvYFMUkk+ADFcLesAD8GuttGQHoDqklvY4roYEnCU0ONwAaujjPjHNANOdx8HFKnLlifFwKVASLjtNaTDEYlYHjIHFZPVtTM8TJFbyk5x7NbDSzAmlWwMAzsHUV17i03EGJc/KpmsT2dbTHSn0vVrK3sIYneRXUcjFWMOvWBBJmYHPuoaG09JZjCNuPdRA9nziBcfKqIUa7pqNuN3gkedd/fdi7ri6yDWc15rXvI9kK9D0FWdhJY+hRBoEzt91BLN9VsXI/ixgVJ07V7JL1C10uKq2GnbT/Dpn5U0rpm0EwKD8qYxN1/WLO41BES4XAHJoEc8UoCRTqxx0qv1CLT/AERmWFc8c4qNZi3j1CEgbQU5xQIbbSIUmsDK7Zktpd6jrjOMn7Aj60PtRrjafbpGjIynojcEfKq9GEcT9xMy71IOD1qg1eCfWLy2KlGmLhPFnC5zz+lYXr5118XJ4xtdM1iwt9Ekkvpx6bcQnMYXBVc8AfCvNItWitb4i2uAQWYsjYK48vrirC80O9MDLqNvPBcJlQYVeRSByCGAPBrH3ej+izgRxyhyeWmUrx78cGiKwq1rfUL/AFO89MQSZQj3r0q17IQSJazzFCFlK43Dg4Hl96xHrPVW0TEvI54HvPAFepCJbeCKJZDhVC/YVdYxhyW0/vGLhdgpp37idorpjQHIc5oRGGwH6mrZEzFeqjNAG/vCWQYp7pl8970obggjEnWgOOwBx3fNMB5OUp7J4v8AU6UMltwAfrQDtyg+wc0lbrlDXdpBzvFJCxfG4YoB4KjgKc0q54gSQwpUAW3uGTR7V/D4UBIquhuxNIx4JLcCk2nXV1plr6LLhjGMg1QWVvc2usGOd/ZznFNOtR3jMGwvSho7IjAqOTUO21KCaZ4Y5fEOop6SmXeN2NppKQNXZtytt4Ao9pIxtoiAOBUfUdzRvk5wtcsGb0WMBscUxi0ErYJK0ixdOEoYDNxv4rRQ6EJbePY+CVyaAzt/KRZkbPdUaKUvfQgL+Ci6ujRJLEX9lsVFgBW9hIb8AoJpLeZhGAUrktjPb7NWjU+jCUCVQD4eni+VOgK2Wly6pceNVbZCh6M+Mkn4AVd9jxe6jp15NfK5juCO67zjIAPQeQ6VF48L45/14RNW1NdQ08SaffLFKrAEOoOPrXn2sydxE0t1dd7O2ea2msdlTC0hgZ4UJ5CjKn6eVYu/0yGJvWyNMy9FIwKiIh0WvbFRpA7q7hv7rIjjcOB8Ac5r0yK7iuo0lhCyI4yCK86uxm2kHTKkVP7ManJYWUYnLGM8HHl8a0rGua/jtulJBJMfyobON3scmo1vfRXPMdypHuPB+xoxByHMo4plppTxklOKDIw3gBTRTI7FsuMChbW3Bt44oBgGHYspxSVlL42nNIlnZvGOK4NyeLeKAWR3hypxTlZc8KaGu9iTuFPVXwTvHNAOXbk5U0qSBsN4hxSoMDTdZiitLfEUhKrg4FUs9wX1aafuJNrA4OK0+lQhNLt1MYzsGeKc6qzH1Y4+FVqMYjTo5LbUGmkgk2tnHFTRdMjSepk8TZ6VqWjBKnYMD4UGcDOdg+1I9ZG+vwFkURPyvGRXbG6K2y5hc8ccVO1dPXY2j2Km6fH/AAUfhHC0DVfDflTzDJ191ay17XW0SRq0MnC4PFVI2kkbRkfCrjQezk+tTGTHdWqnDSEdfgPeacRviCmYjtkdVv3vbmTubeRu8bgAZJrZdm+wt3e91e6orWkITCwn22+fu/rW607Q9O0rHo8C94OsjDLH6+X0p11rdnYRSS3sywJEN21mG5vkOpravF+sbcv4ptX0m19L06wijC20bogTyJZssfsB961FxaLZyMqgKg9kD3Vl4tas9XNtcWl5BlZFmeKRwsgwQcbfkK9ElhhvYV3dCOGFRy01pw3xi7yRZo2XHFebdo7VBc+rHHn869ivdFYI3djINZS67JemSsWV/ljH5mub4W11/wBK528i9CN05RQdq+0aktZCNIIAuM5JA+tbfX7TTuxtrFvi3zucxxL1Y+81kbG5ur1Zb24s9qQKXLR9cDywfOurjpkbLi5b7KZYWO3KEc4q2W3GxW554499VlrqqzahFEttLGNp3M4wSfLj3dfvV9Eu6CQDqORWvxiWPymERrUmPdGu4e7PNRThIiGRg2elX9uik7h7DJuAqkld5GaQAEOFI+GQKyvxfjWnL+gFkEfhU5pi7dvKmlvYAjI3VwNIVzuAFYtzwy4ICmnR4C5YGmAsFwGGTXE3sD46AJuBU7VPNKn7WWNRuFKg1pYxuNNgywHqx/SgNGyucN1qs1XVDY6HCbdwZBGOKzOn9rWDCOclnY4xTRrb5ZnKhqDNG2OWplvPC6I5JUt1pt22H8DHZQFJrGRcdfwVOtAVtI8MPZFZ7tPfejSIF53DFTdNuO+so3c48PSga02h6SNU1JUkkKxIN8m3qRnp+deor3NnZrFEgREAAVRgCsP2LCiEyqMszkn5KOPzNaq7m3RMR5qCK6eOuRrn5LbOJjy+ti54INUGo9n7fW9SuXn8iqAj4VamTL2gz1GaJaYDls8li5rWGMyyMnZi1jd7y2hXvI7uMJkcYU4rbdnbm4hjaxuMkx8oW67fcaqEyNP25wWm3ZPxJNShOYZBcK2X75FbnOQxC/rS5K7CuO2TjWOc0xdveDPsoNzU1n2xZ86i3kvc6ZMw9uTCL8zxWDqZjtNp4voY70qu8lvwjJHVRn3cVQnTIhod53Ue3vbViBjocZ/vW+vIE9DEbKCFTI+lZi+nUyrECuWTaBn7/lmtqdObk9mb0eGOeOKQqD3kQbNTrOBVuCvkciofZgl9Ks2/lG01YKwW7YjosnNNCNaNi32HrE5jP0NUlrumvvRfNJdpHwUn9Ksp5Rb3d/Hu/wB4OPkcGqeWc2uramyHDybUjx73A5/I1MqhjNS1Gey7RywI7GEPgffH6VpIpleFSM8iqK7MMd/JcOoYLIy8/OirrcaqAAMCuW3iXZTpfKVCk8k0SMoB0NUH7+QDqtPXtDEAOVqdW0Rddg4NKs+e0sJGCRSoAF3O9xBFAFdgIxnI5FZqC3xqO7DYDdRWugk37MKACgHy4qFGoS4ZVQZJ6n302SfbzuiAmOQkdDRJtRmdgXgfHwqTaSzMmxlGRT5Y5W64ApqxkNcV7ydCImG3nmp9u0qW6Ktu3C0TU96zn/tqfbqzW6HPUUaMbzscDHodu5TazIxP/mR+gq7kkBtJQDyo/ImqjRj6FoVrvPJQ/mxP61PZSWcDowA/OuyvrDit7SlF/wDNLWLrth3VLtfal9xyBVUkv/UUm78MIC/lU5Jtt0kAPOCxqkgW7F0mH8koA+H/ADNHdwDGhz4riIf+6/2qJakq90hHPe5/pRDmTUrJCTjvwfsrH9KLesnT2hsJW8PWq+/kDyWUI6d5uP0olzNtHWq6SbfewvnhTXM615KofaD0IINec3sr+mSZCoQuxck588n8xXorN4FNeVavdOur3KqsaASPuOPEcMMDNaUllyQXZM/5PED5nOKPHcBnl8z3mDx9Kg6JJ3FrEg59Y2fgMn+1caU2k0omZIwX3L4s58/LNX9Ms8oeuzH96AZxuRQfo1RLqRRrksjEbYoRK3zAwKj61dRtfrKGYlR7OMA+fU/Kq+5ne6uJcDEk+1OP5VJqN8riPCFJEJ4QJRkOSx+9QbWwtGll3gkA8CrmVPXFV9lBtqqi3R3lwhGMGsLx9uik/R13aWiWrlY+a5a2dqbdWaPJxXbuTFo9Ot5CbZMY6VDQO4t7YTQBY8AtzSrlwSs0GSM7qVImgswJ5Sh8O1B08+Kgt4Lop5E4pUqaV5YwhI924k0SbIIGfKlSoUymsXDC6Ix8KuLRs2iHHlSpUoJ6FcoI9KhQfgCgfap0M5aDO3BAUdfjSpV316cM9oskhXtGMecQqYZCuq8fykUqVURiSNDqErL18J+tSYMjULR2YsxlZiT79rf3pUqm3qrj9oWN9Myg4qAkrEqT1BpUq53W0ocm3Q/CvJ+0U0i6zeRo20FnJIHJ6mlSq6sr/SHYnbDCR+KVs/c0DWbgmVBjnYRn6UqVXPTP7UOpMxYOxyT5VywYnUFz5RZ/OlSrOO1n5wrt5kmoV/Cq3EMg6vECfvSpVF+l17QLrmBxnyp0HFunypUqybBz8zwZ/mpUqVAf/9k=",
+      "blood_group": "O+",
+      "created_at": "2026-06-24T08:11:14.487Z"
+    }
+  ],
+  "donors": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "John Doe",
+      "blood_group": "O+",
+      "age": 29,
+      "phone": "555-0192",
+      "email": "john.doe@example.com",
+      "address": "742 Evergreen Terrace, Springfield",
+      "last_donation_date": "2026-03-15",
+      "is_available": true,
+      "created_at": "2026-06-24T06:19:51.727Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name": "Sarah Smith",
+      "blood_group": "A-",
+      "age": 34,
+      "phone": "555-0143",
+      "email": "sarah.smith@example.com",
+      "address": "123 Maple Street, Metropolis",
+      "last_donation_date": "2026-05-10",
+      "is_available": true,
+      "created_at": "2026-06-24T06:19:51.727Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "name": "Rakib",
+      "blood_group": "B+",
+      "age": 23,
+      "phone": "01881555923",
+      "email": "rakib1@gmail.com",
+      "address": "Khagan, Savar, Dhaka",
+      "last_donation_date": null,
+      "is_available": true,
+      "created_at": "2026-06-24T08:00:14.538Z"
+    }
+  ],
+  "blood_requests": [
+    {
+      "id": 1,
+      "requester_id": 1,
+      "patient_name": "Robert Stark",
+      "blood_group": "O+",
+      "hospital_name": "Springfield General Hospital",
+      "contact_number": "555-9876",
+      "urgency_level": "critical",
+      "status": "pending",
+      "request_date": "2026-06-24T06:19:51.727Z",
+      "notes": "Urgent surgery requirements."
+    },
+    {
+      "id": 2,
+      "requester_id": 1,
+      "patient_name": "Jane Foster",
+      "blood_group": "A-",
+      "hospital_name": "Metropolis Mercy Hospital",
+      "contact_number": "555-4321",
+      "urgency_level": "high",
+      "status": "fulfilled",
+      "request_date": "2026-06-24T06:19:51.727Z",
+      "notes": "Fulfilled by donor Sarah Smith."
+    }
+  ],
+  "donations": [
+    {
+      "id": 1,
+      "donor_id": 1,
+      "request_id": null,
+      "donation_date": "2026-03-15",
+      "blood_group": "O+",
+      "units": 1,
+      "hospital": "Springfield Blood Bank",
+      "notes": "Routine blood drive donation."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "user_name": "System Administrator",
+      "rating": 5,
+      "comment": "Fastest blood coordination system in the country. Helping hospitals and clinics connect with direct volunteers instantly. A life-saving platform!",
+      "created_at": "2026-06-24T06:20:06.274Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "user_name": "Sarah Smith",
+      "rating": 5,
+      "comment": "Highly intuitive portal. Registered as an A- donor and got matched with an urgent request within minutes. Extremely rewarding experience!",
+      "created_at": "2026-06-24T06:20:06.274Z"
+    }
+  ]
+}
